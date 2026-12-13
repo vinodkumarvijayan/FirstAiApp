@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Big Gemini Star -->
+    <path android:pathData="M 54,18 Q 54,38 74,38 Q 54,38 54,58 Q 54,38 34,38 Q 54,38 54,18 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="34" android:startY="18" android:endX="74" android:endY="58">
+                <item android:color="#4285F4" android:offset="0.0"/>
+                <item android:color="#D96570" android:offset="0.5"/>
+                <item android:color="#F4B400" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Smaller Star Left -->
+    <path android:fillColor="#34A853" android:pathData="M 28,15 Q 28,25 38,25 Q 28,25 28,35 Q 28,25 18,25 Q 28,25 28,15 Z" />
+
+    <!-- Smaller Star Right -->
+    <path android:fillColor="#F4B400" android:pathData="M 82,50 Q 82,58 90,58 Q 82,58 82,66 Q 82,58 74,58 Q 82,58 82,50 Z" />
+
+    <!-- Android Bugdroid Dome -->
+    <path
+        android:fillColor="#3DDC84"
+        android:pathData="M 32,80 C 32,55 42,45 54,45 C 66,45 76,55 76,80 Z" />
+
+    <!-- Bugdroid Eyes -->
+    <path android:fillColor="#1E1E1E" android:pathData="M 43,62 a 3.5,3.5 0 1,0 7,0 a 3.5,3.5 0 1,0 -7,0" />
+    <path android:fillColor="#1E1E1E" android:pathData="M 58,62 a 3.5,3.5 0 1,0 7,0 a 3.5,3.5 0 1,0 -7,0" />
+
+    <!-- Bugdroid Antennas -->
+    <path
+        android:strokeColor="#3DDC84"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M 43,47 L 35,32 M 65,47 L 73,32" />
+</vector>

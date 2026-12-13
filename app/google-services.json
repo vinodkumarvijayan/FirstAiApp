@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "399977566618",
+    "project_id": "firstaiapp-d2595",
+    "storage_bucket": "firstaiapp-d2595.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399977566618:android:af7e5fee9980e105c66a23",
+        "android_client_info": {
+          "package_name": "com.vk.firstaiapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXdwbmjsV6TBE4hgpEmd_6FWRWQuJIN3k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

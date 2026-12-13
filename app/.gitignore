@@ -1,0 +1,14 @@
+/build
+.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+*.jks
+*.keystore
+# Environment and secrets
+.env
+.env.*
+secrets.properties
+# IDE temporary files
+*.iml
