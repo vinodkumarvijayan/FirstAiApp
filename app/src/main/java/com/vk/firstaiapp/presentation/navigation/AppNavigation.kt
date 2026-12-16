@@ -9,7 +9,9 @@ import com.vk.firstaiapp.presentation.chat.ChatScreen
 import com.vk.firstaiapp.presentation.chat.MockInterviewScreen
 import com.vk.firstaiapp.presentation.chat.RoastScreen
 import com.vk.firstaiapp.presentation.home.HomeScreen
+import com.vk.firstaiapp.presentation.ondevice.DeviceCheckScreen
 import com.vk.firstaiapp.presentation.quiz.QuizScreen
+import com.vk.firstaiapp.presentation.safe.SafeDemoScreen
 import com.vk.firstaiapp.presentation.sampler.SamplerScreen
 import com.vk.firstaiapp.ui.theme.FirstAiAppTheme
 
@@ -53,6 +55,16 @@ fun AppNavigation() {
         // Detail Screen: Day 6: Reliable Output (Quiz Show)
         composable(Screen.Quiz.route) {
             QuizScreen(onNavigateBack = { navController.popBackStack() })
+        }
+
+        // Detail Screen: Day 7: Production-Safe AI
+        composable(Screen.SafeDemo.route) {
+            SafeDemoScreen(onNavigateBack = { navController.popBackStack() })
+        }
+
+        // Detail Screen: Day 8: Can my phone run AI?
+        composable(Screen.DeviceCheck.route) {
+            DeviceCheckScreen(onNavigateBack = { navController.popBackStack() })
         }
     }
 }

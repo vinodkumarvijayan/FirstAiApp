@@ -8,12 +8,14 @@ plugins {
 android {
     namespace = "com.vk.firstaiapp"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
 
     defaultConfig {
         applicationId = "com.vk.firstaiapp"
-        minSdk = 24
+        minSdk = 26
         targetSdk = 37
         versionCode = 1
         versionName = "1.0"
@@ -57,10 +59,13 @@ dependencies {
     // Add the dependencies for the Firebase AI Logic and App Check libraries
     // When using the BoM, you don't specify versions in Firebase library dependencies
     implementation(libs.firebase.ai)
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
-    implementation("androidx.compose.material:material-icons-extended")
-    implementation("com.google.firebase:firebase-appcheck-playintegrity")
-    implementation("com.google.firebase:firebase-appcheck-debug")
+    implementation(libs.kotlinx.serialization.json)
+    implementation(libs.androidx.compose.material.icons.extended)
+    implementation(libs.firebase.appcheck.playintegrity)
+    implementation(libs.google.firebase.appcheck.debug)
+
+    implementation( libs.genai.summarization )
+    implementation( libs.kotlinx.coroutines.guava )
 
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))

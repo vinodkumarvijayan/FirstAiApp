@@ -23,4 +23,10 @@ sealed class Screen(val route: String) {
 
     /** Screen for Day 6: Reliable Output (Structured JSON Quiz Show) */
     object Quiz : Screen("quiz")
+
+    /** Screen for Day 7: Production-Safe AI (Retries, Timeout, App Check) */
+    object SafeDemo : Screen("safe_demo")
+
+    /** Screen for Day 8: Why On-Device AI (Can my phone run AI?) */
+    object DeviceCheck : Screen("device_check")
 }

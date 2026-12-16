@@ -32,7 +32,9 @@ fun HomeScreen(onNavigate: (String) -> Unit) {
         DayItem("Day 3: Sampler Playground", "Temperature, Top-K, and Top-P concepts", Screen.Sampler.route),
         DayItem("Day 4: Roast Reviewer", "Prompt Engineering, Personas, and Formatting", Screen.Roast.route),
         DayItem("Day 5: Mock Interviewer", "Multi-turn chat & Memory comparison (Full vs Last 3 turns)", Screen.MockInterview.route),
-        DayItem("Day 6: Reliable Output", "Structured JSON Schema & Validation (Quiz Show)", Screen.Quiz.route)
+        DayItem("Day 6: Reliable Output", "Structured JSON Schema & Validation (Quiz Show)", Screen.Quiz.route),
+        DayItem("Day 7: Production-Safe AI", "Retries, 30s timeout, offline guard, wrong model & App Check", Screen.SafeDemo.route),
+        DayItem("Day 8: Can my phone run AI?", "Device RAM/storage, Gemini Nano status & model fit check", Screen.DeviceCheck.route)
     )
 
     Scaffold(
