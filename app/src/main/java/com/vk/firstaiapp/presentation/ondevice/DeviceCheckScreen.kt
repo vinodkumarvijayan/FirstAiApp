@@ -27,7 +27,6 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -91,7 +90,6 @@ fun DeviceCheckScreen(
 }
 
 /** Stateless UI for the "Can my phone run AI?" screen, supporting previews and sharing. */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DeviceCheckScreenContent(
     uiState: DeviceCheckUiState,
@@ -253,7 +251,11 @@ fun DeviceCheckScreenContent(
                     },
                     enabled = !uiState.isCheckingNano,
                 ) {
-                    Icon(Icons.Default.Share, contentDescription = null, modifier = Modifier.size(18.dp))
+                    Icon(
+                        Icons.Default.Share,
+                        contentDescription = null,
+                        modifier = Modifier.size(18.dp)
+                    )
                     Spacer(modifier = Modifier.width(8.dp))
                     Text("Share", maxLines = 1)
                 }
@@ -314,7 +316,7 @@ private fun NanoStatusBadge(
     status: NanoStatus,
     modifier: Modifier = Modifier,
 ) {
-    val (bgColor, textColor, badgeTitle) = when (status) {
+    val [bgColor, textColor, badgeTitle] = when (status) {
         NanoStatus.AVAILABLE -> Triple(DeviceCheckColors.Green, Color.White, "AVAILABLE")
         NanoStatus.DOWNLOADABLE -> Triple(DeviceCheckColors.Amber, Color.White, "DOWNLOADABLE")
         NanoStatus.DOWNLOADING -> Triple(DeviceCheckColors.Amber, Color.White, "DOWNLOADING")
@@ -370,7 +372,7 @@ private fun ModelFitRow(item: ModelFitItem) {
 
 @Composable
 private fun FitChip(fit: Fit) {
-    val (container, content, text) = when (fit) {
+    val [container, content, text] = when (fit) {
         Fit.FITS -> Triple(DeviceCheckColors.GreenContainer, DeviceCheckColors.Green, "Fits")
         Fit.TIGHT -> Triple(DeviceCheckColors.AmberContainer, DeviceCheckColors.Amber, "Tight")
         Fit.NO_ROOM -> Triple(DeviceCheckColors.RedContainer, DeviceCheckColors.Red, "No room")
