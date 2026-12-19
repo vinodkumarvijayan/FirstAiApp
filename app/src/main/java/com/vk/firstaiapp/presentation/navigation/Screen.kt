@@ -29,4 +29,7 @@ sealed class Screen(val route: String) {
 
     /** Screen for Day 8: Why On-Device AI (Can my phone run AI?) */
     object DeviceCheck : Screen("device_check")
+
+    /** Screen for Day 9: Ready-made On-Device AI (Offline summariser) */
+    object OfflineSummarizer : Screen("offline_summarizer")
 }

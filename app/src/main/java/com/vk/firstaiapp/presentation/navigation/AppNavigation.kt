@@ -10,6 +10,7 @@ import com.vk.firstaiapp.presentation.chat.MockInterviewScreen
 import com.vk.firstaiapp.presentation.chat.RoastScreen
 import com.vk.firstaiapp.presentation.home.HomeScreen
 import com.vk.firstaiapp.presentation.ondevice.DeviceCheckScreen
+import com.vk.firstaiapp.presentation.ondevice.SummarizerScreen
 import com.vk.firstaiapp.presentation.quiz.QuizScreen
 import com.vk.firstaiapp.presentation.safe.SafeDemoScreen
 import com.vk.firstaiapp.presentation.sampler.SamplerScreen
@@ -65,6 +66,11 @@ fun AppNavigation() {
         // Detail Screen: Day 8: Can my phone run AI?
         composable(Screen.DeviceCheck.route) {
             DeviceCheckScreen(onNavigateBack = { navController.popBackStack() })
+        }
+
+        // Detail Screen: Day 9: Offline summariser
+        composable(Screen.OfflineSummarizer.route) {
+            SummarizerScreen(onNavigateBack = { navController.popBackStack() })
         }
     }
 }
